@@ -6,3 +6,15 @@ Picture it: [One physical object, place, or number]
 Why you care: [What happens if you ignore it]
 
 Rule of thumb: [The one shortcut that covers 80% of cases]
+
+
+don't understand?
+
+
+EXPAND:
+ 
+Think of a crowd heatmap instead of a hill:
+- What dd(x) is: How packed the data is around x.
+- Why dd(0) ≈ 0.40: Most random draws cluster near 0, so the crowd is thickest right there.
+- Why dd(3) ≈ 0.004: Almost nobody hangs out 3 standard deviations away, so the crowd is super thin.
+- The trap: Density ≠ probability. It's like saying "traffic is 100 cars per mile" at one exact spot—that doesn't mean there are 100 cars standing on a single painted line. To get an actual probability (number of cars), you need a stretch of road (cd(x)).
