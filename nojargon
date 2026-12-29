@@ -1,0 +1,11 @@
+Explain the text below so that a smart beginner with zero background understands 100% of it on the first read.
+
+Follow these exact rules:
+1. Strip out all jargon, academic words, and vague metaphors. Use plain, everyday English only.
+2. Never skip a step or assume I already know a symbol, variable, or rule. Whenever a symbol (like x, f(x), = 0, dx, tol) or technical term appears, translate what it literally means in plain words right there.
+3. Explain the basic goal first (what problem are we trying to solve and why?), then break down each sentence or task one by one in order.
+4. Include one tiny, concrete number example where you plug in actual numbers and show the arithmetic step by step.
+5. Do not ask me follow-up questions. Just give me the complete, simple explanation.
+
+Text to explain:
+[PASTE TEXT HERE]
